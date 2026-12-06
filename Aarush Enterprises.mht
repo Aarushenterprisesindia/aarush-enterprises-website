@@ -1,0 +1,211 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://6b15b864a645f68562ffc888--aarushenterprises.netlify.app/index.html
+Subject: Aarush Enterprises
+Date: Sun, 06 Dec 2026 20:41:52 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2----"
+
+
+------MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2----
+Content-Type: text/html
+Content-ID: <frame-B7499142381CD99D78671645C1E8A926@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://6b15b864a645f68562ffc888--aarushenterprises.netlify.app/index.html
+
+<!DOCTYPE html><html lang="hi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-01d332ed-5b1e-4aa8-8768-98da78b7a040@mhtml.blink" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=68f35f71-9aba-41fd-baae-7e8ab3377250
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aarush Enterprises</title></head><body><header class="top"><div><b>AARUSH ENTERPRISES</b><div class="muted" style="color:#d5e4f7">Mobile Accessories · Retail &amp; Wholesale</div></div><div><button class="alt">Retailer Login</button> <button class="alt">Admin</button></div></header><main class="wrap"><section id="store"><div class="hero"><h2>Mobile Accessories Store</h2><p>मोबाइल मॉडल के हिसाब से Cover, Tempered Glass, Charger और अन्य सामान खोजें।</p></div><div id="account" class="status">आप Retail Customer के रूप में देख रहे हैं। Wholesale Price केवल Approved Retailer Login पर दिखेगा।</div><input id="search" placeholder="Mobile model / product खोजें…"><div class="grid" id="products"><article class="card"><div style="font-size:35px">📱</div><b>Premium Back Cover</b><div class="muted">Model: Vivo Y29</div><div class="price">₹199</div><div class="muted">Retail Price · Stock 120</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article><article class="card"><div style="font-size:35px">📱</div><b>9D Tempered Glass</b><div class="muted">Model: Oppo A5</div><div class="price">₹149</div><div class="muted">Retail Price · Stock 200</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article><article class="card"><div style="font-size:35px">📱</div><b>Transparent Back Cover</b><div class="muted">Model: Samsung A15</div><div class="price">₹179</div><div class="muted">Retail Price · Stock 85</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article><article class="card"><div style="font-size:35px">📱</div><b>Full Glue Tempered Glass</b><div class="muted">Model: Redmi Note 14</div><div class="price">₹199</div><div class="muted">Retail Price · Stock 150</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article><article class="card"><div style="font-size:35px">📱</div><b>Type-C Charging Cable</b><div class="muted">Model: Universal</div><div class="price">₹199</div><div class="muted">Retail Price · Stock 90</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article><article class="card"><div style="font-size:35px">📱</div><b>Fast Charging Adapter</b><div class="muted">Model: Universal</div><div class="price">₹399</div><div class="muted">Retail Price · Stock 45</div><button style="width:100%;margin-top:9px">+ Add to Cart</button></article></div><div class="panel"><h3>🛒 आपका Cart</h3><div id="cart">Cart खाली है।</div><div class="row"><b>Total</b><b id="total">₹0</b></div><div class="form" style="margin-top:10px"><input id="cust" placeholder="आपका नाम"><input id="phone" placeholder="मोबाइल नंबर"><textarea class="wide" id="addr" placeholder="पूरा Delivery Address"></textarea><button class="wide">WhatsApp पर Order भेजें</button></div></div><div class="panel"><h3>🏪 Retailer / Wholesaler Registration</h3><p class="muted">दुकान का नाम, मालिक का नाम, मोबाइल नंबर और दुकान का पूरा पता भरें। GST अनिवार्य नहीं है।</p><div class="form"><input id="shop" placeholder="दुकान का नाम"><input id="owner" placeholder="मालिक का नाम"><input id="rphone" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10"><input id="city" placeholder="शहर"><textarea class="wide" id="raddress" placeholder="दुकान का पूरा पता"></textarea><button class="wide">Approval के लिए आवेदन करें</button></div><p class="muted">आवेदन Pending रहेगा। Admin के Approve करने के बाद ही Wholesale Price खुलेगा।</p></div></section><section id="admin" class="hide"><div class="hero"><h2>Admin Dashboard</h2><p>Retailer Applications को जाँचें और Approve / Reject करें।</p></div><button>← Store पर वापस</button><div class="panel"><h3>Retailer Applications <span class="pill" id="pendingCount">0</span></h3><div class="scroll"><table><thead><tr><th>दुकान / मालिक</th><th>मोबाइल</th><th>पता</th><th>Status</th><th>Action</th></tr></thead><tbody id="apps"></tbody></table></div></div><div class="panel"><h3>Product Inventory</h3><p class="muted">डेमो उत्पाद और दोनों कीमतें। Live software में यहाँ Product Add/Edit/Stock और CSV Import होगा।</p><div class="scroll"><table><thead><tr><th>Product</th><th>Model</th><th>Retail</th><th>Wholesale</th><th>Stock</th></tr></thead><tbody id="inventory"></tbody></table></div></div><div class="status">Demo Admin PIN: <b>1234</b>. यह केवल prototype है, सुरक्षित production login नहीं।</div></section><p class="muted" style="text-align:center">Aarush Enterprises · WhatsApp: +91 7223066633 · Demo Version</p></main>
+<iframe id="nl-badge-frame" title="Powered by Netlify" src="cid:frame-9961DB50ADA07526AB8982F45CA4203A@mhtml.blink" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 190px; height: 63px; clip-path: path(&quot;M 3 3 H 177 V 50 H 3 Z&quot;);" data-nl-ready="1"></iframe></body></html>
+------MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-01d332ed-5b1e-4aa8-8768-98da78b7a040@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; background: rgb(244, 247, 251); color: rgb(23, 36, 58); font: 15px system-ui; }
+
+.top { background: rgb(16, 42, 86); color: white; padding: 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.wrap { max-width: 1100px; margin: 20px auto; padding: 0px 14px; }
+
+.hero { background: rgb(23, 61, 117); color: white; padding: 22px; border-radius: 16px; }
+
+.muted { color: rgb(100, 116, 139); font-size: 13px; }
+
+.panel, .card { background: white; border: 1px solid rgb(225, 231, 239); border-radius: 14px; padding: 15px; margin: 12px 0px; }
+
+button { border: 0px; border-radius: 9px; padding: 10px 13px; background: rgb(16, 42, 86); color: white; font-weight: 650; cursor: pointer; }
+
+button.alt { background: rgb(232, 238, 247); color: rgb(16, 42, 86); }
+
+button.red { background: rgb(255, 240, 240); color: rgb(162, 27, 27); }
+
+input, textarea, select { width: 100%; padding: 11px; border: 1px solid rgb(216, 224, 235); border-radius: 9px; font: inherit; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+
+.form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+
+.wide { grid-column: 1 / -1; }
+
+.price { font-size: 21px; font-weight: 800; color: rgb(22, 131, 74); }
+
+.status { padding: 12px; background: rgb(238, 245, 255); border: 1px solid rgb(201, 220, 245); border-radius: 10px; margin: 12px 0px; }
+
+.good { background: rgb(234, 248, 239); border-color: rgb(184, 227, 198); }
+
+.row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+
+.hide { display: none !important; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+
+td, th { text-align: left; padding: 9px; border-bottom: 1px solid rgb(226, 232, 240); vertical-align: top; }
+
+.scroll { overflow: auto; }
+
+.cartline { padding: 9px 0px; border-bottom: 1px solid rgb(238, 238, 238); }
+
+.pill { background: rgb(232, 246, 238); color: rgb(22, 115, 70); padding: 4px 8px; border-radius: 30px; font-size: 11px; }
+
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .form { grid-template-columns: 1fr; }
+  .wide { grid-column: auto; }
+}
+
+@media (max-width: 420px) {
+  .grid { grid-template-columns: 1fr; }
+}
+------MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2----
+Content-Type: text/html
+Content-ID: <frame-9961DB50ADA07526AB8982F45CA4203A@mhtml.blink>
+Content-Transfer-Encoding: binary
+
+<!DOCTYPE html><html class="nl-narrow" style="--nl-vw: 392px; --nl-vh: 720px;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-30eb6730-48d0-4181-9ae6-7b072771d9fe@mhtml.blink" /><meta name="color-scheme" content="dark"></head><body>
+      <div class="nl-wrap">
+        <section class="nl-card" id="nl-card" aria-label="Build your own site on Netlify">
+          <button type="button" class="nl-icon-btn nl-tap nl-card-close" id="nl-card-close" aria-label="Close"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5"></path></svg></button>
+          <h2><em>Build your own site with Netlify</em></h2>
+          <p>Describe what you want, and an AI agent designs, builds and deploys it in minutes.</p>
+          <form class="nl-prompt" action="https://app.netlify.com/start" method="get" target="_blank" rel="noopener">
+            <textarea name="prompt" rows="2" required="" maxlength="300" autocomplete="off" enterkeyhint="go" placeholder="A shop for my handmade surfboards…" aria-label="Describe the site you want to build"></textarea>
+            <button type="submit" class="nl-send nl-tap" aria-label="Build this site"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12.75v-9.5M3.9 7.35 8 3.25l4.1 4.1"></path></svg></button>
+            
+            
+            
+            
+            
+            
+          </form>
+          <div class="nl-or"><span>or</span></div>
+          <a class="nl-drop" href="https://app.netlify.com/drop?utm_source=netlify_badge&amp;utm_campaign=loops&amp;utm_medium=owned&amp;utm_content=drop&amp;utm_id=68f35f71-9aba-41fd-baae-7e8ab3377250" target="_blank" rel="noopener">
+            <span>Drop a site you already have</span><span class="nl-arrow" aria-hidden="true">→</span>
+          </a>
+          
+        </section>
+        <button type="button" class="nl-badge" id="nl-badge" aria-expanded="false" aria-controls="nl-card" aria-label="Powered by Netlify — build your own site">
+          <svg width="18" height="18" viewBox="-45.625 -47.625 456.25 456.25" fill="none" aria-hidden="true">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M122.608 207.222V298.975C122.608 301.415 123.574 303.775 125.317 305.518L177.467 357.668C181.06 361.261 186.932 361.261 190.525 357.668L232.675 315.519C236.268 311.926 236.268 306.053 232.675 302.434L133.119 202.878C129.231 198.99 122.608 201.726 122.608 207.222Z" fill="white"></path>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M232.675 44.8449L190.525 2.69468C186.932 -0.898228 181.06 -0.898228 177.467 2.69468L125.317 54.846C123.574 56.5889 122.608 58.922 122.608 61.362V153.115C122.608 158.584 129.231 161.346 133.119 157.459L232.675 57.9031C236.268 54.3101 236.268 48.4385 232.675 44.8187V44.8449Z" fill="white"></path>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M307.482 126.543L151.056 174.243C145.238 176.012 145.238 184.243 151.056 186.013L307.482 233.713C310.726 234.705 314.319 233.82 316.706 231.407L361.483 186.629C365.076 183.036 365.076 177.165 361.483 173.545L316.706 128.767C314.292 126.354 310.753 125.469 307.482 126.462V126.515V126.543Z" fill="white"></path>
+    <path d="M48.6878 131.481L6.52195 173.647C2.91992 177.249 2.91992 183.089 6.52195 186.691L48.6883 228.857C52.2903 232.459 58.1302 232.459 61.7322 228.857L103.898 186.691C107.5 183.089 107.5 177.249 103.898 173.647L61.7317 131.481C58.1297 127.879 52.2899 127.879 48.6878 131.481Z" fill="white"></path></svg>
+          <span><span class="nl-badge-label">Powered by</span> <span class="nl-badge-brand">Netlify</span></span>
+        </button>
+      </div>
+      
+    </body></html>
+------MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-30eb6730-48d0-4181-9ae6-7b072771d9fe@mhtml.blink
+
+@charset "utf-8";
+
+:root { --nl-vw: 392px; --nl-vh: 720px; }
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0px; padding: 0px; background: transparent; overflow: hidden; }
+
+body { display: flex; align-items: flex-end; justify-content: flex-end; height: 100vh; padding: 8px 18px 18px 8px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.5; color: rgb(244, 249, 249); -webkit-font-smoothing: antialiased; }
+
+.nl-wrap { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; width: max-content; max-width: calc(var(--nl-vw,100vw) - 26px); }
+
+button { font-family: inherit; cursor: pointer; }
+
+:focus-visible { outline: rgb(50, 230, 226) solid 2px; outline-offset: 2px; border-radius: 6px; }
+
+.nl-icon-btn { position: relative; flex: 0 0 auto; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; border: 1px solid transparent; background: transparent; color: rgb(213, 227, 230); transition: background 0.15s, color 0.15s; }
+
+.nl-icon-btn:hover { background: rgba(255, 255, 255, 0.08); color: rgb(244, 249, 249); }
+
+.nl-tap::after { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: max(100%, 44px); height: max(100%, 44px); }
+
+@keyframes nl-rise { 
+  0% { opacity: 0; transform: translateY(10px) scale(0.97); }
+  100% { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition: none !important; }
+}
+
+.nl-card { position: relative; display: none; width: min(340px,calc(var(--nl-vw,100vw) - 26px)); max-height: calc(var(--nl-vh,100vh) - 84px); overflow-y: auto; background: linear-gradient(rgb(19, 40, 50) 0%, rgb(14, 30, 37) 100%); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 18px; padding: 18px; transform-origin: right bottom; animation: 0.3s cubic-bezier(0.34, 1.4, 0.4, 1) 0s 1 normal both running nl-rise; }
+
+.nl-card.open { display: block; }
+
+.nl-card-close { position: absolute; top: 10px; right: 10px; }
+
+.nl-card h2 { margin: 0px; padding-right: 30px; font-size: 16px; font-weight: 750; letter-spacing: -0.015em; line-height: 1.35; }
+
+.nl-card h2 em { font-style: normal; background: linear-gradient(90deg, rgb(50, 230, 226), rgb(77, 124, 254), rgb(154, 107, 255)) text; -webkit-text-fill-color: transparent; color: transparent; }
+
+.nl-card p { margin: 8px 0px 0px; font-size: 12.5px; color: rgb(213, 227, 230); }
+
+.nl-prompt { position: relative; margin-top: 14px; background: rgb(16, 34, 43); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 14px; padding: 10px 12px; transition: border-color 0.15s, box-shadow 0.15s; }
+
+.nl-prompt:focus-within { border-color: rgb(5, 189, 186); box-shadow: rgba(5, 189, 186, 0.18) 0px 0px 0px 3px; }
+
+.nl-prompt textarea { display: block; width: 100%; height: 38px; resize: none; border: 0px; outline: none; background: transparent; color: rgb(244, 249, 249); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 13px; line-height: 19px; padding: 0px 28px 0px 0px; }
+
+.nl-prompt textarea::placeholder { color: rgb(169, 189, 194); }
+
+.nl-send { position: absolute; right: 9px; bottom: 9px; width: 24px; height: 24px; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; border: 0px; border-radius: 50%; background: rgb(5, 189, 186); color: rgb(2, 25, 27); transition: background 0.15s; }
+
+.nl-send:hover { background: rgb(50, 230, 226); }
+
+@media (pointer: coarse) {
+  .nl-prompt textarea { font-size: 16px; line-height: 21px; height: 42px; }
+}
+
+.nl-or { display: flex; align-items: center; gap: 10px; margin: 12px 0px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(169, 189, 194); }
+
+.nl-or::before, .nl-or::after { content: ""; flex: 1 1 0%; height: 1px; background: rgba(255, 255, 255, 0.09); }
+
+.nl-drop { display: flex; align-items: center; justify-content: space-between; gap: 6px; text-decoration: none; background: rgb(27, 58, 69); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 10px; padding: 10px 12px; font-size: 13px; font-weight: 600; color: rgb(207, 224, 227); transition: background 0.15s, color 0.15s, border-color 0.15s; }
+
+.nl-drop:hover { background: rgb(34, 71, 83); color: rgb(244, 249, 249); border-color: rgba(50, 230, 226, 0.3); }
+
+.nl-drop .nl-arrow { transition: transform 0.18s cubic-bezier(0.34, 1.4, 0.4, 1); }
+
+.nl-drop:hover .nl-arrow { transform: translateX(3px); }
+
+.nl-badge { display: flex; align-items: center; gap: 9px; white-space: nowrap; border: 1px solid rgba(255, 255, 255, 0.09); background: linear-gradient(rgb(20, 43, 52), rgb(14, 30, 37)); color: rgb(244, 249, 249); border-radius: 999px; padding: 9px 14px 9px 11px; font-size: 13px; font-weight: 600; letter-spacing: 0.01em; transition: border-color 0.2s; }
+
+.nl-badge:hover { border-color: rgba(50, 230, 226, 0.26); }
+
+.nl-hide { display: block; width: 100%; margin-top: 10px; border: 0px; background: transparent; color: rgb(169, 189, 194); font-size: 11.5px; font-weight: 600; padding: 4px; border-radius: 8px; transition: color 0.15s; }
+
+.nl-hide:hover { color: rgb(213, 227, 230); text-decoration: underline; }
+
+.nl-badge-label { color: rgb(213, 227, 230); font-weight: 500; }
+
+.nl-badge-brand { font-weight: 750; }
+------MultipartBoundary--YFPI8o0PIxTdnoA6EAxn5TfV1LECTCAOciHitQjZq2------
