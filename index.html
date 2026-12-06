@@ -1,108 +1,472 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aarush Enterprises</title>
+<title>Aarush Enterprises | Mobile Accessories – Retail &amp; Wholesale</title>
+<meta name="description" content="Aarush Enterprises product catalogue: cables, chargers, audio, phone cases, tempered glass, camera rings and cleaning accessories. Enquire on WhatsApp.">
+<meta name="theme-color" content="#102a56">
 <style>
-body{margin:0;font-family:Arial;background:#f4f6fa;color:#17243a}
-header{background:#102a56;color:white;padding:20px}
-header h2{margin:0}
-main{max-width:1000px;margin:20px auto;padding:15px}
-.hero{background:#173d75;color:white;padding:25px;border-radius:12px}
-input,textarea{width:100%;padding:12px;margin:7px 0;box-sizing:border-box;border:1px solid #ccc;border-radius:7px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.card,.panel{background:white;padding:16px;border-radius:12px;margin:12px 0;border:1px solid #ddd}
-.card h3{font-size:17px}
-.price{color:green;font-weight:bold}
-button{background:#102a56;color:white;border:0;padding:12px;border-radius:7px;margin-top:8px}
-small{color:#667}
+:root{
+  --navy:#102a56;--navy-2:#173d75;--ink:#17243a;--muted:#5d6b80;--line:#dde3ec;
+  --bg:#f4f6fa;--card:#fff;--accent:#f5b700;--green:#128c4a;--wa:#25d366;
+  --radius:14px;--shadow:0 1px 2px rgba(16,42,86,.06),0 6px 18px rgba(16,42,86,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.top-inner{max-width:1200px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;margin-right:auto;text-decoration:none}
+.brand b{font-size:19px;letter-spacing:.06em}
+.brand span{font-size:12.5px;color:#c9d8ef}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;color:#e6eefb}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav .count{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;margin-left:4px;border-radius:999px;background:var(--accent);color:var(--navy);font-size:12px;font-weight:700}
+
+main{max-width:1200px;margin:0 auto;padding:18px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:28px 24px;border-radius:var(--radius);display:grid;gap:10px}
+.hero h1{margin:0;font-size:clamp(24px,4vw,34px)}
+.hero p{margin:0;color:#d5e4f7;max-width:62ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;padding:11px 16px;font-weight:600;text-decoration:none;background:var(--navy);color:#fff;transition:transform .08s ease,background .15s}
+.btn:hover{background:#0b2047}
+.btn:active{transform:translateY(1px)}
+.btn.wa{background:var(--wa);color:#073b1d}
+.btn.wa:hover{background:#1fbe5b}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:#eef2f8}
+.btn.small{padding:8px 11px;font-size:14px}
+
+/* Notice */
+.notice{margin:16px 0 0;background:#fff8e1;border:1px solid #f3dd9b;color:#5a4400;border-radius:12px;padding:12px 14px;font-size:14.5px}
+.notice strong{color:#3d2e00}
+
+/* Catalogue toolbar */
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0 10px}
+.section-head h2{margin:0;font-size:24px}
+.result-count{color:var(--muted);font-size:14px}
+.toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;display:grid;gap:10px;box-shadow:var(--shadow)}
+.search{position:relative}
+.search input{width:100%;padding:12px 14px 12px 40px;border:1px solid #c9d2df;border-radius:10px;font-size:16px;background:#fbfcfe}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:hover:not([aria-pressed="true"]){background:#eef2f8}
+
+/* Product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.thumb{position:relative;display:block;width:100%;padding:0;border:0;background:#eef2f7;aspect-ratio:4/5;cursor:zoom-in}
+.thumb img{width:100%;height:100%;object-fit:contain}
+.thumb .zoom{position:absolute;right:8px;bottom:8px;background:rgba(16,42,86,.85);color:#fff;font-size:12px;font-weight:600;padding:5px 9px;border-radius:999px}
+.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--navy-2);background:#e7eef9;padding:3px 8px;border-radius:999px}
+.card h3{margin:0;font-size:16.5px;line-height:1.3}
+.desc{margin:0;color:var(--muted);font-size:14px}
+.mrp{margin-top:auto;padding-top:6px;font-size:14px}
+.mrp b{color:var(--green);font-size:17px}
+.mrp small{display:block;color:var(--muted);font-size:12px}
+.mrp.enquire b{color:var(--navy)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.actions .btn{padding:9px 8px;font-size:13.5px}
+.actions .btn.added{background:#e7f6ec;color:var(--green)}
+.empty{grid-column:1/-1;text-align:center;padding:30px;background:#fff;border:1px dashed #c9d2df;border-radius:var(--radius);color:var(--muted)}
+
+/* Panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:28px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);scroll-margin-top:90px}
+.panel h2{margin:0 0 4px;font-size:21px}
+.panel > p{margin:0 0 12px;color:var(--muted);font-size:14px}
+label{display:block;font-size:13.5px;font-weight:600;margin:10px 0 4px}
+input,textarea{width:100%;padding:11px 12px;border:1px solid #c9d2df;border-radius:9px;font:inherit;font-size:16px;background:#fbfcfe}
+textarea{min-height:76px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.panel .btn{width:100%;margin-top:14px;padding:13px}
+.hint{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+.error{color:#b42318;font-size:13.5px;margin:8px 0 0;min-height:1em}
+
+.enquiry-list{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:8px}
+.enquiry-list li{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:8px}
+.enquiry-list img{width:44px;height:54px;object-fit:contain;background:#eef2f7;border-radius:6px;flex:0 0 auto}
+.enquiry-list .info{flex:1;min-width:0;font-size:14px}
+.enquiry-list .info span{display:block;color:var(--muted);font-size:12px}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:28px;height:28px;border:1px solid var(--line);border-radius:7px;background:#fff;font-weight:700;color:var(--navy)}
+.qty output{min-width:22px;text-align:center;font-weight:600}
+.remove{border:0;background:none;color:#b42318;font-size:13px;padding:4px}
+.empty-cart{color:var(--muted);font-size:14px;border:1px dashed #c9d2df;border-radius:10px;padding:14px;text-align:center}
+
+/* Lightbox */
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:min(96vw,980px);width:100%;max-height:96vh}
+dialog.lightbox::backdrop{background:rgba(7,17,36,.82)}
+.lb-inner{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;max-height:94vh}
+.lb-head{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.lb-head h3{margin:0;font-size:16px;flex:1}
+.lb-close{border:0;background:#eef2f8;border-radius:8px;width:36px;height:36px;font-size:20px;line-height:1;color:var(--navy)}
+.lb-img{overflow:auto;background:#eef2f7;flex:1}
+.lb-img img{margin:auto;max-width:100%;height:auto}
+.lb-foot{padding:10px 12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.lb-foot .btn{margin-left:auto}
+
+footer{margin-top:34px;background:var(--navy);color:#c9d8ef;font-size:14px}
+footer .inner{max-width:1200px;margin:auto;padding:20px 18px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:#fff}
+
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:15;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+@media (max-width:560px){
+  main{padding:12px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card-body{padding:10px}
+  .card h3{font-size:14.5px}
+  .desc{display:none}
+  .actions{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .nav a{padding:6px 9px;font-size:13px}
+  .panels{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
-<header>
-<h2>AARUSH ENTERPRISES</h2>
-<p>Mobile Accessories | Retail & Wholesale</p>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#">
+      <b>AARUSH ENTERPRISES</b>
+      <span>Mobile Accessories · Retail &amp; Wholesale</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#enquiry">Enquiry list <span class="count" id="navCount">0</span></a>
+      <a href="#retailer">Retailer registration</a>
+    </nav>
+  </div>
 </header>
+
 <main>
-<section class="hero">
-<h1>Welcome to Aarush Enterprises</h1>
-<p>Mobile accessories at retail and wholesale prices.</p>
-</section>
+  <section class="hero">
+    <h1>Mobile accessories for shops and customers</h1>
+    <p>Browse cables, chargers, audio, phone cases, tempered glass, camera rings and cleaning products. Add items to your enquiry list and send it to us on WhatsApp.</p>
+    <div class="cta">
+      <a class="btn light" href="#catalogue">View catalogue</a>
+      <a class="btn wa" id="heroWa" href="https://wa.me/917223066633" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </div>
+  </section>
 
-<h2>Our Products</h2>
-<input id="search" placeholder="Search products..." oninput="showProducts()">
-<div class="grid" id="products"></div>
+  <p class="notice" role="note"><strong>Please note:</strong> where shown, the price is the <strong>printed MRP on the packaging, for reference only</strong>. Please confirm the final price, availability and phone-model compatibility with us on WhatsApp before ordering.</p>
 
-<section class="panel">
-<h2>🛒 Your Cart</h2>
-<div id="cart">Your cart is empty.</div>
-<h3 id="total">Total: ₹0</h3>
-<input id="name" placeholder="Your Name">
-<input id="phone" placeholder="Mobile Number">
-<textarea id="address" placeholder="Delivery Address"></textarea>
-<button onclick="order()">Order on WhatsApp</button>
-</section>
+  <section id="catalogue" aria-labelledby="catTitle" style="scroll-margin-top:90px">
+    <div class="section-head">
+      <h2 id="catTitle">Product catalogue</h2>
+      <span class="result-count" id="resultCount" aria-live="polite"></span>
+    </div>
+    <div class="toolbar">
+      <div class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="search" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0">Search products</label>
+        <input id="search" type="search" placeholder="Search product, brand, model no. or type (e.g. Type-C, JB-255, case)…" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+    <div class="grid" id="products"></div>
+  </section>
 
-<section class="panel">
-<h2>Retailer Registration</h2>
-<input id="shop" placeholder="Shop Name">
-<input id="owner" placeholder="Owner Name">
-<input id="mobile" placeholder="Mobile Number">
-<input id="city" placeholder="City">
-<textarea id="shopaddress" placeholder="Shop Address"></textarea>
-<button onclick="register()">Apply for Wholesale Account</button>
-<p><small>Wholesale minimum order ₹5,000. Approval required.</small></p>
-</section>
+  <div class="panels">
+    <section class="panel" id="enquiry" aria-labelledby="enqTitle">
+      <h2 id="enqTitle">🛒 Your enquiry list</h2>
+      <p>We will reply on WhatsApp with the final price, availability and compatibility for your phone model.</p>
+      <ul class="enquiry-list" id="cart"></ul>
+      <form id="orderForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" autocomplete="name" required>
+        <label for="phone">Mobile number</label>
+        <input id="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10-digit mobile number" required>
+        <label for="model">Your phone model (for cases, glass &amp; camera rings)</label>
+        <input id="model" placeholder="e.g. Vivo Y29, Samsung A35, iPhone 15">
+        <label for="address">Delivery address</label>
+        <textarea id="address" autocomplete="street-address" required></textarea>
+        <p class="error" id="orderError" role="alert"></p>
+        <button class="btn wa" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+    </section>
+
+    <section class="panel" id="retailer" aria-labelledby="retTitle">
+      <h2 id="retTitle">🏪 Retailer registration</h2>
+      <p>Shop owners can apply for a wholesale account. Wholesale rates are shared directly with approved retailers.</p>
+      <form id="retailerForm" novalidate>
+        <div class="form-row">
+          <div><label for="shop">Shop name</label><input id="shop" required></div>
+          <div><label for="owner">Owner name</label><input id="owner" autocomplete="name" required></div>
+        </div>
+        <div class="form-row">
+          <div><label for="mobile">Mobile number</label><input id="mobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required></div>
+          <div><label for="city">City</label><input id="city" autocomplete="address-level2" required></div>
+        </div>
+        <label for="shopaddress">Shop address</label>
+        <textarea id="shopaddress" required></textarea>
+        <p class="error" id="retailerError" role="alert"></p>
+        <button class="btn" type="submit">Apply for wholesale account</button>
+        <p class="hint">Wholesale minimum order ₹5,000. Approval required. GST is not mandatory.</p>
+      </form>
+    </section>
+  </div>
 </main>
+
+<footer>
+  <div class="inner">
+    <span>© <span id="year"></span> Aarush Enterprises · Mobile Accessories · Retail &amp; Wholesale</span>
+    <span>WhatsApp: <a href="https://wa.me/917223066633" target="_blank" rel="noopener">+91 72230 66633</a></span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/917223066633" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5Z"/></svg>
+</a>
+
+<dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+  <div class="lb-inner">
+    <div class="lb-head">
+      <h3 id="lbTitle"></h3>
+      <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    </div>
+    <div class="lb-img"><img id="lbImg" alt=""></div>
+    <div class="lb-foot">
+      <span id="lbNote"></span>
+      <a class="btn wa small" id="lbWa" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+  </div>
+</dialog>
+
 <script>
-const items=[
-["JB-253 EXTER Type-C Cable","₹299"],
-["JB-113 Soundbar 16W","₹1,599"],
-["JB-260 MICRON Micro USB Cable","₹399"],
-["JB-255 MONITOR Type-C Cable","₹599"],
-["Funky Stereo Earphones","₹199"],
-["JB-CH35 MAXO USB Charger","₹449"],
-["JB-259 BRIGADE Type-C Cable","₹599"],
-["JB-CH43 DIRECTOR Charger","₹599"],
-["JB-CH19 METRO Charger","₹599"],
-["JB-CH81 HYDRA PD Charger","₹1,799"]
+const WHATSAPP = "917223066633";
+
+/* Product catalogue.
+   - img: exact filename in the repository root (do not rename/move).
+   - mrp: printed MRP from the packaging/poster, or null when none is printed.
+   No stock quantities or wholesale prices are listed on purpose. */
+const CATEGORIES = [
+  {id:"all", label:"All"},
+  {id:"cables", label:"Cables"},
+  {id:"chargers", label:"Chargers"},
+  {id:"audio", label:"Audio"},
+  {id:"cases", label:"Cases & Covers"},
+  {id:"glass", label:"Screen Protection"},
+  {id:"camera", label:"Camera Rings"},
+  {id:"cleaning", label:"Cleaning & Care"}
 ];
-let cart=[];
-function showProducts(){
-let q=document.getElementById("search").value.toLowerCase();
-document.getElementById("products").innerHTML=items
-.filter(p=>p[0].toLowerCase().includes(q))
-.map((p,i)=>`<div class="card"><h3>${p[0]}</h3>
-<div class="price">${p[1]} MRP</div>
-<button onclick="add(${items.indexOf(p)})">Add to Cart</button></div>`).join("");
+
+const PRODUCTS = [
+  {id:"jb253", name:"JBTEK JB-253 EXTER Type-C Cable", img:"exter-type-c-cable.webp", w:1086, h:1536, cat:"cables", mrp:299, desc:"15W fast charge & sync Type-C cable.", keys:"jbtek exter usb type c type-c charging data"},
+  {id:"jb260", name:"JBTEK JB-260 MICRON Micro USB Cable", img:"micron-micro-usb-cable.webp", w:1086, h:1536, cat:"cables", mrp:399, desc:"45W silicon micro USB cable. Black / White.", keys:"jbtek micron micro usb silicon charging"},
+  {id:"jb255", name:"JBTEK JB-255 MONITOR Type-C Cable", img:"monitor-type-c-cable.webp", w:1086, h:1536, cat:"cables", mrp:599, desc:"80W fast charge & sync Type-C cable. Black / White.", keys:"jbtek monitor type c type-c 80w braided"},
+  {id:"jb259", name:"JBTEK JB-259 BRIGADE Type-C Cable", img:"brigade-type-c-cable.webp", w:1086, h:1536, cat:"cables", mrp:599, desc:"80W soft, tangle-free Type-C cable. Black / White.", keys:"jbtek brigade type c type-c 80w"},
+  {id:"ch35", name:"JBTEK JB-CH35 MAXO Dual USB Charger", img:"maxo-dual-usb-charger.webp", w:1086, h:1536, cat:"chargers", mrp:449, desc:"15W dual USB charger with cable. Multiple colours.", keys:"jbtek maxo dual usb charger adapter 15w"},
+  {id:"ch43", name:"JBTEK JB-CH43 DIRECTOR Fast Charger", img:"director-fast-charger.webp", w:1086, h:1536, cat:"chargers", mrp:599, desc:"25W quick charge USB charger with fast cable.", keys:"jbtek director fast charger adapter 25w qc"},
+  {id:"ch19", name:"JBTEK JB-CH19 METRO Fast Charger", img:"metro-fast-charger.webp", w:1086, h:1536, cat:"chargers", mrp:599, desc:"15W single USB fast charger.", keys:"jbtek metro fast charger adapter 15w"},
+  {id:"ch81", name:"JBTEK JB-CH81 HYDRA PD/QC Charger", img:"hydra-pd-qc-charger.webp", w:1086, h:1536, cat:"chargers", mrp:1799, desc:"80W PD/QC fast charger with fast charging cable inside.", keys:"jbtek hydra pd qc 80w fast charger adapter flash warp dash dart turbo"},
+  {id:"jb113", name:"JBTEK JB-113 Soundbar 16W", img:"jbtek-soundbar.webp", w:1086, h:1536, cat:"audio", mrp:1599, desc:"16W wireless soundbar with FM, USB, TF card and AUX.", keys:"jbtek soundbar speaker bluetooth wireless fm tws"},
+  {id:"funky", name:"Funky Stereo Earphones", img:"funky-stereo-earphones.webp", w:1086, h:1536, cat:"audio", mrp:199, desc:"Wired stereo earphones with clear sound.", keys:"jbtek funky earphones handsfree wired stereo"},
+  {id:"floral", name:"Floral Magic Case (MagSafe design)", img:"floral-magic-case.webp", w:1024, h:1536, cat:"cases", mrp:null, chart:true, desc:"Soft case with butterfly charm. See image for Redmi, Vivo, Oppo, Realme, Motorola, Tecno & OnePlus models.", keys:"floral magic case cover magsafe butterfly girls soft back cover redmi vivo oppo realme motorola tecno oneplus"},
+  {id:"textured", name:"Premium Textured Back Cover", img:"premium-textured-cover.webp", w:1152, h:1536, cat:"cases", mrp:null, desc:"Two-tone textured back cover in multiple colours.", keys:"premium textured back cover case"},
+  {id:"flip", name:"Leather Flip Wallet Case", img:"leather-flip-wallet-case.webp", w:1536, h:1024, cat:"cases", mrp:null, desc:"Leather-finish flip wallet case with stand. Tan, brown, blue and black.", keys:"leather flip wallet case cover book stand"},
+  {id:"magsafe", name:"MagSafe Clear Case (Box Pack)", img:"magsafe-clear-case-model-chart.webp", w:864, h:1536, cat:"cases", mrp:null, chart:true, desc:"Clear MagSafe case. See image for iPhone and Samsung models.", keys:"magsafe clear case transparent box pack iphone samsung galaxy fold flip"},
+  {id:"milake", name:"MILAKE 300CC Big Curved Edge Tempered Glass", img:"milake-curved-tempered-glass.webp", w:928, h:1536, cat:"glass", mrp:null, desc:"Curved-edge tempered glass for curved-display phones.", keys:"milake 300cc curved tempered glass screen guard protector"},
+  {id:"imakeglass", name:"iMake Full Glue Tempered Glass", img:"imake-full-glue-glass-chart.webp", w:1128, h:1536, cat:"glass", mrp:null, chart:true, desc:"Full-glue curved glass. See image for Vivo, Oppo, Realme, Moto, Infinix, OnePlus & Redmi models.", keys:"imake i make full glue tempered glass curved screen guard vivo oppo realme moto infinix oneplus redmi"},
+  {id:"rings", name:"Camera Lens Rings (Android)", img:"camera-rings-model-chart.webp", w:1536, h:1512, cat:"camera", mrp:null, chart:true, desc:"Lens shield camera rings in black & silver. See image for Android models.", keys:"camera lens ring protector shield android samsung vivo oppo realme redmi oneplus nothing moto"},
+  {id:"cloth", name:"POWERSKY Cleaning Cloth", img:"powersky-cleaning-cloth.webp", w:1536, h:1536, cat:"cleaning", mrp:null, desc:"Soft cleaning cloth for phone screens, in assorted colours.", keys:"powersky cleaning cloth microfiber wipe"},
+  {id:"foam", name:"iMake Multipurpose Perfume Foam Cleaner 650ml", img:"imake-foam-cleaner.webp", w:864, h:1536, cat:"cleaning", mrp:null, desc:"650ml multipurpose foam cleaner spray.", keys:"imake i make foam cleaner spray perfume multipurpose 650ml"}
+];
+
+const $ = id => document.getElementById(id);
+const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+const catLabel = Object.fromEntries(CATEGORIES.map(c => [c.id, c.label]));
+const inr = n => "₹" + n.toLocaleString("en-IN");
+const waLink = text => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+let activeCat = "all";
+let cart = loadCart();
+
+function loadCart(){
+  try{
+    const saved = JSON.parse(localStorage.getItem("aarush-enquiry") || "[]");
+    return Array.isArray(saved) ? saved.filter(i => byId[i.id] && i.qty > 0) : [];
+  }catch(e){ return []; }
 }
-function add(i){cart.push(items[i]);draw()}
-function draw(){
-document.getElementById("cart").innerHTML=cart.map(p=>p[0]).join("<br>")||"Your cart is empty.";
-document.getElementById("total").innerText="Total: Price confirmation pending";
+function saveCart(){ try{ localStorage.setItem("aarush-enquiry", JSON.stringify(cart)); }catch(e){} }
+
+function renderChips(){
+  $("chips").innerHTML = CATEGORIES.map(c => {
+    const n = c.id === "all" ? PRODUCTS.length : PRODUCTS.filter(p => p.cat === c.id).length;
+    return `<button type="button" class="chip" data-cat="${c.id}" aria-pressed="${c.id === activeCat}">${c.label} (${n})</button>`;
+  }).join("");
 }
-function order(){
-if(!cart.length)return alert("Please add products first");
-let n=document.getElementById("name").value;
-let p=document.getElementById("phone").value;
-let a=document.getElementById("address").value;
-if(!n||!p||!a)return alert("Please fill all details");
-let msg="Order enquiry: "+n+", "+p+", "+a+". Products: "+cart.map(x=>x[0]).join(", ");
-window.open("https://wa.me/917223066633?text="+encodeURIComponent(msg));
+
+function priceHtml(p){
+  return p.mrp
+    ? `<div class="mrp"><b>${inr(p.mrp)}</b> printed MRP<small>Reference only – confirm final price on WhatsApp</small></div>`
+    : `<div class="mrp enquire"><b>Price on enquiry</b><small>Confirm price &amp; model compatibility on WhatsApp</small></div>`;
 }
-function register(){
-let s=document.getElementById("shop").value;
-let o=document.getElementById("owner").value;
-let m=document.getElementById("mobile").value;
-let c=document.getElementById("city").value;
-let a=document.getElementById("shopaddress").value;
-if(!s||!o||!m||!c||!a)return alert("Please fill all details");
-let msg="Retailer application: Shop "+s+", Owner "+o+", Mobile "+m+", City "+c+", Address "+a;
-window.open("https://wa.me/917223066633?text="+encodeURIComponent(msg));
+
+function productEnquiry(p){
+  return `Hello Aarush Enterprises, I am interested in: ${p.name}` +
+    (p.mrp ? ` (printed MRP ${inr(p.mrp)})` : "") +
+    `. Please confirm the final price, availability and compatibility with my phone model.`;
 }
-showProducts();
+
+function renderProducts(){
+  const q = $("search").value.trim().toLowerCase();
+  const terms = q.split(/\s+/).filter(Boolean);
+  const list = PRODUCTS.filter(p => {
+    if(activeCat !== "all" && p.cat !== activeCat) return false;
+    const hay = (p.name + " " + p.desc + " " + p.keys + " " + catLabel[p.cat]).toLowerCase();
+    return terms.every(t => hay.includes(t));
+  });
+
+  $("resultCount").textContent = `${list.length} of ${PRODUCTS.length} products`;
+
+  if(!list.length){
+    $("products").innerHTML = `<div class="empty">No products match your search. Try another word, choose “All”, or <a href="${waLink("Hello Aarush Enterprises, I am looking for: " + q)}" target="_blank" rel="noopener">ask us on WhatsApp</a>.</div>`;
+    return;
+  }
+
+  $("products").innerHTML = list.map(p => {
+    const inCart = cart.some(i => i.id === p.id);
+    return `<article class="card">
+      <button type="button" class="thumb" data-zoom="${p.id}" aria-label="View larger photo of ${p.name}">
+        <img src="${p.img}" alt="${p.name}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async">
+        <span class="zoom">${p.chart ? "View model chart" : "Tap to enlarge"}</span>
+      </button>
+      <div class="card-body">
+        <span class="tag">${catLabel[p.cat]}</span>
+        <h3>${p.name}</h3>
+        <p class="desc">${p.desc}</p>
+        ${priceHtml(p)}
+        <div class="actions">
+          <button type="button" class="btn small ${inCart ? "added" : ""}" data-add="${p.id}">${inCart ? "✓ Added" : "+ Add to list"}</button>
+          <a class="btn wa small" href="${waLink(productEnquiry(p))}" target="_blank" rel="noopener">Enquire</a>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function renderCart(){
+  const count = cart.reduce((s, i) => s + i.qty, 0);
+  $("navCount").textContent = count;
+  if(!cart.length){
+    $("cart").innerHTML = `<li class="empty-cart">Your enquiry list is empty. Add products from the catalogue above.</li>`;
+    return;
+  }
+  $("cart").innerHTML = cart.map(i => {
+    const p = byId[i.id];
+    return `<li>
+      <img src="${p.img}" alt="" width="44" height="54" loading="lazy">
+      <div class="info">${p.name}<span>${p.mrp ? inr(p.mrp) + " printed MRP (reference)" : "Price on enquiry"}</span></div>
+      <div class="qty" aria-label="Quantity for ${p.name}">
+        <button type="button" data-dec="${p.id}" aria-label="Decrease quantity">−</button>
+        <output>${i.qty}</output>
+        <button type="button" data-inc="${p.id}" aria-label="Increase quantity">+</button>
+      </div>
+      <button type="button" class="remove" data-remove="${p.id}" aria-label="Remove ${p.name}">Remove</button>
+    </li>`;
+  }).join("");
+}
+
+function setQty(id, delta){
+  const item = cart.find(i => i.id === id);
+  if(item){ item.qty += delta; if(item.qty <= 0) cart = cart.filter(i => i.id !== id); }
+  else if(delta > 0){ cart.push({id, qty:1}); }
+  saveCart(); renderCart(); renderProducts();
+}
+
+function openLightbox(p){
+  $("lbTitle").textContent = p.name;
+  $("lbImg").src = p.img;
+  $("lbImg").alt = p.name;
+  $("lbImg").width = p.w; $("lbImg").height = p.h;
+  $("lbNote").textContent = p.chart
+    ? "Model list shown for reference. Please confirm your exact phone model and availability on WhatsApp."
+    : (p.mrp ? `Printed MRP ${inr(p.mrp)} – reference only.` : "Price on enquiry.");
+  $("lbWa").href = waLink(productEnquiry(p));
+  const dlg = $("lightbox");
+  if(typeof dlg.showModal === "function") dlg.showModal(); else window.open(p.img, "_blank");
+}
+
+/* Events */
+$("search").addEventListener("input", renderProducts);
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest("[data-cat]"); if(!b) return;
+  activeCat = b.dataset.cat; renderChips(); renderProducts();
+});
+$("products").addEventListener("click", e => {
+  const add = e.target.closest("[data-add]");
+  if(add){ if(!cart.some(i => i.id === add.dataset.add)) setQty(add.dataset.add, 1); return; }
+  const z = e.target.closest("[data-zoom]");
+  if(z) openLightbox(byId[z.dataset.zoom]);
+});
+$("cart").addEventListener("click", e => {
+  const t = e.target.closest("button"); if(!t) return;
+  if(t.dataset.inc) setQty(t.dataset.inc, 1);
+  if(t.dataset.dec) setQty(t.dataset.dec, -1);
+  if(t.dataset.remove){ cart = cart.filter(i => i.id !== t.dataset.remove); saveCart(); renderCart(); renderProducts(); }
+});
+$("lbClose").addEventListener("click", () => $("lightbox").close());
+$("lightbox").addEventListener("click", e => { if(e.target === $("lightbox")) $("lightbox").close(); });
+
+const validMobile = v => /^[6-9]\d{9}$/.test(v.replace(/\D/g, "").replace(/^(91|0)(?=\d{10}$)/, ""));
+
+$("orderForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = $("orderError"); err.textContent = "";
+  if(!cart.length){ err.textContent = "Please add at least one product to your enquiry list."; return; }
+  const n = $("name").value.trim(), ph = $("phone").value.trim(), m = $("model").value.trim(), a = $("address").value.trim();
+  if(!n || !ph || !a){ err.textContent = "Please fill in your name, mobile number and delivery address."; return; }
+  if(!validMobile(ph)){ err.textContent = "Please enter a valid 10-digit mobile number."; return; }
+  const lines = cart.map((i, k) => {
+    const p = byId[i.id];
+    return `${k + 1}. ${p.name} × ${i.qty}` + (p.mrp ? ` (printed MRP ${inr(p.mrp)})` : "");
+  });
+  const msg = [
+    "Order enquiry – Aarush Enterprises",
+    `Name: ${n}`, `Mobile: ${ph}`, m ? `Phone model: ${m}` : null, `Address: ${a}`,
+    "", "Products:", ...lines, "",
+    "Please confirm the final price, availability and compatibility."
+  ].filter(x => x !== null).join("\n");
+  window.open(waLink(msg), "_blank", "noopener");
+});
+
+$("retailerForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = $("retailerError"); err.textContent = "";
+  const s = $("shop").value.trim(), o = $("owner").value.trim(), m = $("mobile").value.trim(), c = $("city").value.trim(), a = $("shopaddress").value.trim();
+  if(!s || !o || !m || !c || !a){ err.textContent = "Please fill in all details."; return; }
+  if(!validMobile(m)){ err.textContent = "Please enter a valid 10-digit mobile number."; return; }
+  const msg = [
+    "Retailer application – Aarush Enterprises",
+    `Shop: ${s}`, `Owner: ${o}`, `Mobile: ${m}`, `City: ${c}`, `Address: ${a}`
+  ].join("\n");
+  window.open(waLink(msg), "_blank", "noopener");
+});
+
+$("heroWa").href = waLink("Hello Aarush Enterprises, I would like to know more about your products.");
+$("year").textContent = new Date().getFullYear();
+
+renderChips();
+renderProducts();
+renderCart();
 </script>
 </body>
 </html>
