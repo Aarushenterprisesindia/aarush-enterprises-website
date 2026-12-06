@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarush Enterprises</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f6fa;color:#17243a}
+header{background:#102a56;color:white;padding:20px}
+header h2{margin:0}
+main{max-width:1000px;margin:20px auto;padding:15px}
+.hero{background:#173d75;color:white;padding:25px;border-radius:12px}
+input,textarea{width:100%;padding:12px;margin:7px 0;box-sizing:border-box;border:1px solid #ccc;border-radius:7px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card,.panel{background:white;padding:16px;border-radius:12px;margin:12px 0;border:1px solid #ddd}
+.card h3{font-size:17px}
+.price{color:green;font-weight:bold}
+button{background:#102a56;color:white;border:0;padding:12px;border-radius:7px;margin-top:8px}
+small{color:#667}
+</style>
+</head>
+<body>
+<header>
+<h2>AARUSH ENTERPRISES</h2>
+<p>Mobile Accessories | Retail & Wholesale</p>
+</header>
+<main>
+<section class="hero">
+<h1>Welcome to Aarush Enterprises</h1>
+<p>Mobile accessories at retail and wholesale prices.</p>
+</section>
+
+<h2>Our Products</h2>
+<input id="search" placeholder="Search products..." oninput="showProducts()">
+<div class="grid" id="products"></div>
+
+<section class="panel">
+<h2>🛒 Your Cart</h2>
+<div id="cart">Your cart is empty.</div>
+<h3 id="total">Total: ₹0</h3>
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Mobile Number">
+<textarea id="address" placeholder="Delivery Address"></textarea>
+<button onclick="order()">Order on WhatsApp</button>
+</section>
+
+<section class="panel">
+<h2>Retailer Registration</h2>
+<input id="shop" placeholder="Shop Name">
+<input id="owner" placeholder="Owner Name">
+<input id="mobile" placeholder="Mobile Number">
+<input id="city" placeholder="City">
+<textarea id="shopaddress" placeholder="Shop Address"></textarea>
+<button onclick="register()">Apply for Wholesale Account</button>
+<p><small>Wholesale minimum order ₹5,000. Approval required.</small></p>
+</section>
+</main>
+<script>
+const items=[
+["JB-253 EXTER Type-C Cable","₹299"],
+["JB-113 Soundbar 16W","₹1,599"],
+["JB-260 MICRON Micro USB Cable","₹399"],
+["JB-255 MONITOR Type-C Cable","₹599"],
+["Funky Stereo Earphones","₹199"],
+["JB-CH35 MAXO USB Charger","₹449"],
+["JB-259 BRIGADE Type-C Cable","₹599"],
+["JB-CH43 DIRECTOR Charger","₹599"],
+["JB-CH19 METRO Charger","₹599"],
+["JB-CH81 HYDRA PD Charger","₹1,799"]
+];
+let cart=[];
+function showProducts(){
+let q=document.getElementById("search").value.toLowerCase();
+document.getElementById("products").innerHTML=items
+.filter(p=>p[0].toLowerCase().includes(q))
+.map((p,i)=>`<div class="card"><h3>${p[0]}</h3>
+<div class="price">${p[1]} MRP</div>
+<button onclick="add(${items.indexOf(p)})">Add to Cart</button></div>`).join("");
+}
+function add(i){cart.push(items[i]);draw()}
+function draw(){
+document.getElementById("cart").innerHTML=cart.map(p=>p[0]).join("<br>")||"Your cart is empty.";
+document.getElementById("total").innerText="Total: Price confirmation pending";
+}
+function order(){
+if(!cart.length)return alert("Please add products first");
+let n=document.getElementById("name").value;
+let p=document.getElementById("phone").value;
+let a=document.getElementById("address").value;
+if(!n||!p||!a)return alert("Please fill all details");
+let msg="Order enquiry: "+n+", "+p+", "+a+". Products: "+cart.map(x=>x[0]).join(", ");
+window.open("https://wa.me/917223066633?text="+encodeURIComponent(msg));
+}
+function register(){
+let s=document.getElementById("shop").value;
+let o=document.getElementById("owner").value;
+let m=document.getElementById("mobile").value;
+let c=document.getElementById("city").value;
+let a=document.getElementById("shopaddress").value;
+if(!s||!o||!m||!c||!a)return alert("Please fill all details");
+let msg="Retailer application: Shop "+s+", Owner "+o+", Mobile "+m+", City "+c+", Address "+a;
+window.open("https://wa.me/917223066633?text="+encodeURIComponent(msg));
+}
+showProducts();
+</script>
+</body>
+</html>
